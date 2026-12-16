@@ -1,0 +1,11 @@
+{
+  "pinball_q10": 0.20147008490426302,
+  "pinball_q50": 0.682911487512441,
+  "pinball_q90": 0.4297805877435676,
+  "coverage_p10_p90_quantile_model": 0.7971592603638533,
+  "avg_interval_width_quantile_model": 4.1319903536322915,
+  "coverage_p10_p90_point_plus_normal": 0.7977184610796302,
+  "avg_interval_width_point_plus_normal": 3.612444813880025,
+  "pinball_q50_vs_point_lgbm_mae_over_2": 0.6903742200206006,
+  "window": "d_1914-d_1941"
+}

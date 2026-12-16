@@ -1,0 +1,9 @@
+method,wrmsse,mae,rmse
+ensemble_lgbm_ets,0.6612,1.3569,2.5622
+lightgbm,0.6691,1.3673,2.5644
+auto_ets,0.7203,1.4034,2.7605
+seasonal_naive,0.8429,1.6832,3.3293
+tsb,1.0579,1.4133,2.7482
+moving_avg_28,1.0626,1.4158,2.7791
+adida,1.0713,1.4302,2.8496
+croston,1.1038,1.511,2.9178

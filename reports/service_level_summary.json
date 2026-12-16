@@ -1,0 +1,25 @@
+{
+  "seasonal_naive (point + residual sigma)": {
+    "holding_cost": 6938.992150097403,
+    "z": 2.186202093974372
+  },
+  "lightgbm (point + residual sigma)": {
+    "holding_cost": 5430.4676606305475,
+    "z": 2.013995332683896
+  },
+  "lightgbm quantiles (P50 + P10-P90 band)": {
+    "holding_cost": null,
+    "z": null
+  },
+  "lightgbm point + quantile-band sigma": {
+    "holding_cost": 5383.740057626093,
+    "z": 1.9798784540312881
+  },
+  "target_fill_rate": 0.95,
+  "max_fill_rate": {
+    "lightgbm (point + residual sigma)": 0.9649,
+    "lightgbm point + quantile-band sigma": 0.9673,
+    "lightgbm quantiles (P50 + P10-P90 band)": 0.9398,
+    "seasonal_naive (point + residual sigma)": 0.9596
+  }
+}

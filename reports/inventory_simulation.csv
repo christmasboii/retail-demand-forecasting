@@ -1,0 +1,4 @@
+method,series,stockout_days,stockout_day_rate,fill_rate,lost_units,avg_inventory_units,avg_inventory_value,holding_cost_28d
+seasonal_naive,5748,6410,0.0398,0.9377,21141,107850.5696,304583.0069,5841.3179
+moving_avg_28,5748,7060,0.0439,0.9319,23130,97149.6062,273511.4576,5245.4252
+lightgbm,5748,5738,0.0357,0.9406,20178,90288.0101,254856.4652,4887.6582

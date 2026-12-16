@@ -1,0 +1,4 @@
+dept_id,elasticity,std_err,naive_elasticity,naive_std_err,series,weeks,weeks_off_regular_price
+FOODS_1,0.41,0.1345,-0.1413,0.0427,604,153493,1297
+FOODS_2,0.3266,0.064,0.2511,0.0299,1033,243416,3386
+FOODS_3,1.6903,0.0638,-0.0279,0.0236,1560,393679,4566

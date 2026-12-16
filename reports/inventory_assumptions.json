@@ -1,0 +1,8 @@
+{
+  "lead_time_days": 3,
+  "review_period_days": 7,
+  "service_z": 1.645,
+  "holding_rate_annual": 0.25,
+  "window": "d_1914-d_1941",
+  "sigma_from_fold": 2
+}

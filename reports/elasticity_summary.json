@@ -1,0 +1,20 @@
+{
+  "items_with_price_variation": 958,
+  "series_used": 3197,
+  "dept": {
+    "FOODS_1": {
+      "elasticity": 0.41,
+      "std_err": 0.1345
+    },
+    "FOODS_2": {
+      "elasticity": 0.3266,
+      "std_err": 0.064
+    },
+    "FOODS_3": {
+      "elasticity": 1.6903,
+      "std_err": 0.0638
+    }
+  },
+  "share_items_elastic_lt_minus1": 0.0188,
+  "median_item_elasticity": 1.0385
+}

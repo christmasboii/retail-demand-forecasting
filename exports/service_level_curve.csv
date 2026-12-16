@@ -1,0 +1,53 @@
+policy,z,fill_rate,holding_cost,stockout_days
+seasonal_naive (point + residual sigma),0.0,0.81625,2869.04482,21370
+seasonal_naive (point + residual sigma),0.25,0.84864,3265.05236,18185
+seasonal_naive (point + residual sigma),0.5,0.87446,3683.24357,14787
+seasonal_naive (point + residual sigma),0.75,0.89504,4125.57391,12041
+seasonal_naive (point + residual sigma),1.0,0.91123,4586.47527,9855
+seasonal_naive (point + residual sigma),1.25,0.92359,5063.66338,8194
+seasonal_naive (point + residual sigma),1.5,0.93316,5553.04505,6986
+seasonal_naive (point + residual sigma),1.75,0.94064,6051.44374,6022
+seasonal_naive (point + residual sigma),2.0,0.94662,6557.3596,5312
+seasonal_naive (point + residual sigma),2.25,0.95116,7069.74985,4766
+seasonal_naive (point + residual sigma),2.5,0.95463,7586.15302,4309
+seasonal_naive (point + residual sigma),2.75,0.9575,8106.80053,3973
+seasonal_naive (point + residual sigma),3.0,0.95961,8629.34984,3746
+lightgbm (point + residual sigma),0.0,0.84093,2722.38133,18288
+lightgbm (point + residual sigma),0.25,0.86445,3014.77013,15312
+lightgbm (point + residual sigma),0.5,0.88436,3322.43863,12740
+lightgbm (point + residual sigma),0.75,0.90123,3644.98483,10655
+lightgbm (point + residual sigma),1.0,0.91513,3978.97586,8891
+lightgbm (point + residual sigma),1.25,0.92662,4323.95986,7454
+lightgbm (point + residual sigma),1.5,0.93596,4678.54738,6280
+lightgbm (point + residual sigma),1.75,0.94355,5040.59483,5376
+lightgbm (point + residual sigma),2.0,0.94972,5409.51437,4641
+lightgbm (point + residual sigma),2.25,0.95467,5783.80508,4021
+lightgbm (point + residual sigma),2.5,0.95874,6162.7456,3528
+lightgbm (point + residual sigma),2.75,0.96204,6545.50113,3187
+lightgbm (point + residual sigma),3.0,0.96485,6930.98001,2888
+lightgbm quantiles (P50 + P10-P90 band),0.0,0.69335,1783.83147,40545
+lightgbm quantiles (P50 + P10-P90 band),0.25,0.73169,2013.74353,35861
+lightgbm quantiles (P50 + P10-P90 band),0.5,0.76682,2265.12044,31104
+lightgbm quantiles (P50 + P10-P90 band),0.75,0.79684,2525.24573,27120
+lightgbm quantiles (P50 + P10-P90 band),1.0,0.82351,2801.83552,23578
+lightgbm quantiles (P50 + P10-P90 band),1.25,0.84746,3096.84129,20370
+lightgbm quantiles (P50 + P10-P90 band),1.5,0.86773,3401.60753,17518
+lightgbm quantiles (P50 + P10-P90 band),1.75,0.88513,3720.58439,15072
+lightgbm quantiles (P50 + P10-P90 band),2.0,0.89993,4051.4102,12933
+lightgbm quantiles (P50 + P10-P90 band),2.25,0.91247,4390.97406,11138
+lightgbm quantiles (P50 + P10-P90 band),2.5,0.92319,4737.54142,9479
+lightgbm quantiles (P50 + P10-P90 band),2.75,0.93215,5091.83927,8122
+lightgbm quantiles (P50 + P10-P90 band),3.0,0.93976,5453.81354,6997
+lightgbm point + quantile-band sigma,0.0,0.84093,2722.38133,18288
+lightgbm point + quantile-band sigma,0.25,0.86427,3016.72274,15521
+lightgbm point + quantile-band sigma,0.5,0.88426,3326.83655,13074
+lightgbm point + quantile-band sigma,0.75,0.90112,3649.74509,11031
+lightgbm point + quantile-band sigma,1.0,0.91509,3984.6844,9305
+lightgbm point + quantile-band sigma,1.25,0.92674,4331.12407,7837
+lightgbm point + quantile-band sigma,1.5,0.93627,4684.07883,6656
+lightgbm point + quantile-band sigma,1.75,0.94417,5045.55046,5622
+lightgbm point + quantile-band sigma,2.0,0.95051,5413.34221,4804
+lightgbm point + quantile-band sigma,2.25,0.95588,5787.44593,4144
+lightgbm point + quantile-band sigma,2.5,0.96034,6164.69396,3610
+lightgbm point + quantile-band sigma,2.75,0.96411,6545.66346,3124
+lightgbm point + quantile-band sigma,3.0,0.96727,6928.85904,2757

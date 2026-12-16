@@ -1,0 +1,20 @@
+{
+  "lightgbm": {
+    "wrmsse": 0.6691,
+    "mae": 1.3673,
+    "rmse": 2.5645,
+    "bias": -0.074
+  },
+  "moving_avg_28": {
+    "wrmsse": 1.0626,
+    "mae": 1.4158,
+    "rmse": 2.7791,
+    "bias": -0.0446
+  },
+  "seasonal_naive": {
+    "wrmsse": 0.8429,
+    "mae": 1.6832,
+    "rmse": 3.3293,
+    "bias": -0.0406
+  }
+}

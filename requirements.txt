@@ -1,0 +1,14 @@
+# Pinned versions the results in reports/ were produced with (Python 3.12)
+duckdb==2.0.1
+pandas==2.3.3
+numpy==2.5.5
+pyarrow==26.0.1
+lightgbm==4.7.0
+statsforecast==2.1.1
+matplotlib==3.11.2
+plotly==7.2.0
+streamlit==1.68.0
+python-dotenv==1.2.4
+kaggle>=1.6
+pytest==9.2.0
+ruff==0.17.7
